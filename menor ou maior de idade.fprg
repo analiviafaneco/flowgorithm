@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="menor ou maior de idade"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 03:10:06 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzYwMjsyMDI2LTAzLTE4OyIwMzowMTo1NiAiOzI0MjA="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzYwMjsyMDI2LTAzLTE4OyIwMzoxMDowNiAiOzE7MjUyMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="idade" type="Integer" array="False" size=""/>
+            <output expression="&quot;Qual a sua idade?&quot;" newline="True"/>
+            <input variable="idade"/>
+            <if expression="idade &gt;=18">
+                <then>
+                    <output expression="&quot;Maior de idade&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Menor de idade&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

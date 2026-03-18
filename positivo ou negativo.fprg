@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="positivo ou negativo"/>
+        <attribute name="authors" value="I1D46B"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-03-18 03:16:19 "/>
+        <attribute name="created" value="STFENDZCO0VDRlA1MDdEMTI2MzYwMjsyMDI2LTAzLTE4OyIwMzoxMDozOCAiOzI0MjA="/>
+        <attribute name="edited" value="STFENDZCO0VDRlA1MDdEMTI2MzYwMjsyMDI2LTAzLTE4OyIwMzoxNjoxOSAiOzE7MjUzMw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="n&#250;mero" type="Integer" array="False" size=""/>
+            <input variable="n&#250;mero"/>
+            <if expression="n&#250;mero &lt;1">
+                <then>
+                    <output expression="&quot;Seu n&#250;mero &#233; negativo.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Seu n&#250;mero &#233; positivo.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
